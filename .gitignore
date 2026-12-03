@@ -97,3 +97,16 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Unity Asset Store packs: import them yourself (see the README); their licence keeps them out of the repo
+/Assets/Imports/AllSkyFree*
+/Assets/Imports/ADG_Textures*
+/Assets/Imports/Forst*
+/Assets/Imports/ALP_Assets*
+/Assets/Imports/TerrainTexturesPackFree*
+/Assets/Imports/YughuesFreeBushes2018*
+/Assets/Imports/Mountain Terrain rocks and tree*
+/Assets/Vefects*
+# The rabbit's Mixamo files: download them yourself (see the README); their .meta files stay in the repo
+/Assets/Imports/Bunny/Animations/*.fbx
+/Assets/Imports/Bunny/Animations/*.anim
